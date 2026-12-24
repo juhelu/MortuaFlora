@@ -5,7 +5,7 @@ window.SITE = {
   // ---------- Contatos ----------
   whatsapp: "5511945334323",          // só números, com 55 + DDD
   telefoneFixo: "551142939080",
-  instagram: "ts.serena.art",           // sem @
+  instagram: "str.serena",           // sem @
   email: "juheluani@uni9.edu.br",
   endereco: "Avenida Professor Luiz Ignácio Anhaia Mello, 1363, Vila Prudente, São Paulo - SP",
   mensagemContato: "Olá! Vim pelo site da Mortua Flora e gostaria de falar com vocês.",
