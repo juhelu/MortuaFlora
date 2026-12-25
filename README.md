@@ -32,12 +32,12 @@ O site parece uma loja, mas **não vende nada**. O objetivo é conscientizar sob
 
 ## 🧭 Arquitetura do Site
 
-| 🌿 **Plantas** | Catálogo com 10 Espécies. Os detalhes são "Liberados"" Após o Formulário. |
-| 📖 **Guias** | Dois PDFs: *Guia para Iniciantes* e *Guia de Plantas Exóticas*, com Curiosidades, Origem, Clima e Glossário. |
-| 🧰 **Ferramentas** | Itens Básicos de um Jardineiro, Mostrando que não é Preciso Muito. |
-| ☀️ **Previsões** | Previsão de 7 Dias para Qualquer Cidade do Mundo, com Recomendação de Cultivo por Espécie. |
-| 🏥 **Hospital** | Pronto-Socorro 24h para Plantas em Estado Crítico, com Link para o "Google Maps". |
-| 💬 **Contato** | WhatsApp, Telefone, Instagram, E-mail e Aviso de Privacidade. |
+| 🌿 **Plantas** | Catálogo com 10 Espécies. Os detalhes são "Liberados"" Após o Formulário. | 
+📖 **Guias** | Dois PDFs: *Guia para Iniciantes* e *Guia de Plantas Exóticas*, com Curiosidades, Origem, Clima e Glossário. | 
+🧰 **Ferramentas** | Itens Básicos de um Jardineiro, Mostrando que não é Preciso Muito. | 
+☀️ **Previsões** | Previsão de 7 Dias para Qualquer Cidade do Mundo, com Recomendação de Cultivo por Espécie. | 
+🏥 **Hospital** | Pronto-Socorro 24h para Plantas em Estado Crítico, com Link para o "Google Maps". | 
+💬 **Contato** | WhatsApp, Telefone, Instagram, E-mail e Aviso de Privacidade. 
 
 ## 🔄 Formulários
 
