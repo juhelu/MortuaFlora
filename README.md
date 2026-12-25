@@ -9,21 +9,21 @@
 
 Falso Sistema de Vendas de Plantas Raras e uma Armadilha Contra o Consumismo.
 
-[![Visitar o site](https://img.shields.io/badge/▶_VISITAR_O_SITE-2f5d3a?style=for-the-badge)](https://juhelu.github.io/MortuaFlora/)
+[![Visitar o Site](https://img.shields.io/badge/▶_VISITAR_O_SITE-2f5d3a?style=for-the-badge)](https://juhelu.github.io/MortuaFlora/)
 &nbsp;
-[![Previsões climáticas](https://img.shields.io/badge/☀_PREVISÕES_CLIMÁTICAS-7a1f3d?style=for-the-badge)](https://juhelu.github.io/MortuaFlora/PRE.html)
+[![Previsões Climáticas](https://img.shields.io/badge/☀_PREVISÕES_CLIMÁTICAS-7a1f3d?style=for-the-badge)](https://juhelu.github.io/MortuaFlora/PRE.html)
 
 ![HTML5](https://img.shields.io/badge/HTML5-111?logo=html5&logoColor=e34f26)
 ![CSS3](https://img.shields.io/badge/CSS3-111?logo=css3&logoColor=1572b6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?logo=javascript&logoColor=f7df1e)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-111?logo=github&logoColor=white)
-![LGPD](https://img.shields.io/badge/LGPD-conforme-2f5d3a)
+![LGPD](https://img.shields.io/badge/LGPD)
 
 </div>
 
 ---
 
-## 🥀 A ideia
+## 🥀 Ideia
 
 Dez plantas raras, escolhidas de propósito pela aparência única que as torna alvo do mercado de coleção. Muitas delas estão extintas na natureza ou vivem em regiões de difícil acesso, adaptadas a condições brutais de sobrevivência.
 O site parece uma loja, mas **não vende nada**. O objetivo é conscientizar sobre o consumo de espécies raras e sobre a preservação ambiental. Para desbloquear as plantas, a pessoa precisa preencher um formulário com várias etapas, que filtra de propósito quem só quer chegar rápido ao preço e à informação para revenda.
@@ -32,8 +32,6 @@ O site parece uma loja, mas **não vende nada**. O objetivo é conscientizar sob
 
 ## 🧭 Arquitetura do Site
 
-| Áreas |
-|---|---|
 | 🌿 **Plantas** | Catálogo com 10 Espécies. Os detalhes são "Liberados"" Após o Formulário. |
 | 📖 **Guias** | Dois PDFs: *Guia para Iniciantes* e *Guia de Plantas Exóticas*, com Curiosidades, Origem, Clima e Glossário. |
 | 🧰 **Ferramentas** | Itens Básicos de um Jardineiro, Mostrando que não é Preciso Muito. |
